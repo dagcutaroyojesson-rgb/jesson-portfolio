@@ -6,9 +6,7 @@ import { Head, Link } from '@inertiajs/vue3';
     <Head title="Registration Disabled" />
 
     <div class="p-8 text-center">
-        <h1 class="text-2xl font-bold">
-            Registration Disabled
-        </h1>
+        <h1 class="text-2xl font-bold">Registration Disabled</h1>
 
         <p class="mt-4">
             Only the portfolio owner can access the admin dashboard.

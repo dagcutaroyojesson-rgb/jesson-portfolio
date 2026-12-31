@@ -3,11 +3,13 @@
 ## IT 110 Final Project
 
 ### Project Description
+
 A personal portfolio website developed using Laravel,
 Vue.js, and Inertia.js with an admin dashboard for
 managing portfolio projects.
 
 ### System Features
+
 - Personal Portfolio Website
 - Owner Authentication
 - Admin Dashboard
@@ -16,6 +18,7 @@ managing portfolio projects.
 - Form Validation
 
 ### Technologies Used
+
 - Laravel
 - Vue.js
 - Inertia.js
@@ -76,7 +79,9 @@ npm run dev
 http://127.0.0.1:8000
 
 ### Developer
+
 Jesson Dagcuta
 
 ### Subject
+
 IT 110 - Final Project
